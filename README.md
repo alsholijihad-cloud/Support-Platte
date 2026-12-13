@@ -1,1 +1,1 @@
-# Supprt Platte
+# Support Platte
