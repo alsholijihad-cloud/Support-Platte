@@ -4,7 +4,7 @@ function checkCode() {
 
     let message = document.getElementById("message");
 
-    if (zahl === "5831947260") {
+    if (zahl === "8") {
 
         message.textContent = "Nicht alles was von aussen leer wirkt ist beduetungslos manchmal verbirgt sich im inneren mehr als jemals vermuten wuerde!";
 
