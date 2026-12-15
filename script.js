@@ -21,3 +21,8 @@ function checkCode() {
 
     }
 }
+document.getElementById("code").addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        checkCode();
+    }
+});
