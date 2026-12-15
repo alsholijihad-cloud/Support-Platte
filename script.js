@@ -10,8 +10,8 @@ function checkCode() {
 
     } else {
 
-        message.textContent = "Falsch du Bastard!";
-        message.textContent = "Bro ist zu slow";
+        message.textContent = "Falsch du Bastard!"; OR
+        message.textContent = "Bro ist zu slow"; OR
         message.textContent = "Alles te gut";
 
     }
