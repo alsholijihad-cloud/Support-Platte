@@ -15,7 +15,7 @@ function checkCode() {
             "Alles te gut"
         ];
 
-        let zufall = Math.floor(Math.random() * antworten.length);
+        let zufall = Math.floor(Math.random() *3) antworten.length);
 
         message.textContent = antworten[zufall];
 
