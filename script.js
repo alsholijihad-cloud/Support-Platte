@@ -1,7 +1,6 @@
 function checkCode() {
 
     let zahl = document.getElementById("code").value;
-
     let message = document.getElementById("message");
 
     if (zahl === "8") {
@@ -10,10 +9,15 @@ function checkCode() {
 
     } else {
 
-        message.textContent = "Falsch du Bastard!"; OR
-        message.textContent = "Bro ist zu slow"; OR
-        message.textContent = "Alles te gut";
+        let antworten = [
+            "Falsch du Bastard!",
+            "Bro ist zu slow",
+            "Alles te gut"
+        ];
+
+        let zufall = Math.floor(Math.random() * antworten.length);
+
+        message.textContent = antworten[zufall];
 
     }
-
 }
